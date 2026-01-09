@@ -1,0 +1,38 @@
+
+name: book_app
+description: A new Flutter project.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - res/webmaster.jpeg
+    - res/enter.jpeg
+    - res/sketchup.jpeg
+    - res/photoshop.jpg
+    - res/max_3d.jpeg
+    - res/premier.jpg
+    - res/maya.jpeg
+    - res/gift.jpeg
+    - res/acrepair.png
+
+
+  
+    
+
+
+
